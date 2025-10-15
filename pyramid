@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+ int kat,x,i;
+ printf("piramitin kac katli olmasini istediginizi yaziniz: ");
+ scanf("%d",&kat);
+ for (i=1 ; i<=kat ; i++)
+ {
+    for (x=1 ; x<=kat-i ; x++)
+    {
+        printf(" ");
+    }
+    for (x=0 ; x<2*i-1 ; x++)
+    {
+        printf("*");
+    }
+    printf("\n");
+ }
+
+ return 0;   
+}
